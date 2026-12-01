@@ -223,5 +223,14 @@
     "atm_strike": 14.0,
     "call_iv": 0.92773509765625,
     "put_iv": 0.9160164648437501
+  },
+  {
+    "ticker": "BMNR",
+    "date": "2026-12-01",
+    "expiration": 1798675200,
+    "underlying_price": 13.46,
+    "atm_strike": 13.0,
+    "call_iv": 1.0000000000000003e-05,
+    "put_iv": 0.0312596875
   }
 ]
