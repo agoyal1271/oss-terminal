@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-02",
+  "findings": [
+    {
+      "key": "AAPL.iv_jump",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "warn",
+      "title": "AAPL: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 22% day-over-day.",
+      "value": 0.21952074432373042,
+      "ctx": {}
+    },
+    {
+      "key": "AAPL.iv_rank_low",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.3125610470795077,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.unusual_activity.AMZN261231P00200000",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "warn",
+      "title": "AMZN: unusual options activity",
+      "detail": "AMZN261231P00200000 (~30d tenor): volume 5,014 vs open interest 1,019 -- new positioning, not just today's expiring weekly noise.",
+      "value": 5014,
+      "ctx": {
+        "strike": 200.0,
+        "expiration": 1798675200
+      }
+    },
+    {
+      "key": "AMZN.pc_ratio_deviation",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 2.09 vs its own 10-day average of 0.45.",
+      "value": 2.0883688438700663,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.iv_jump",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "warn",
+      "title": "AMZN: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 35% day-over-day.",
+      "value": 0.3461979443359375,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.iv_rank_low",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.21 vs its own 10-day average of 0.90.",
+      "value": 0.2087912087912088,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_jump",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: ATM IV jumped",
+      "detail": "ATM IV moved from 2% to 77% day-over-day.",
+      "value": 0.773439765625,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 0 (26 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.pc_ratio_deviation",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.80 vs its own 10-day average of 1.63.",
+      "value": 0.8048780487804879,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_jump",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "warn",
+      "title": "BRK-B: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 17% day-over-day.",
+      "value": 0.1684348294067383,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_rank_low",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 3.06 vs its own 10-day average of 1.18.",
+      "value": 3.0597643097643097,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_jump",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 26% day-over-day.",
+      "value": 0.2560499200439453,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 0 (26 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.pc_ratio_deviation",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.28 vs its own 10-day average of 0.59.",
+      "value": 0.2830388692579505,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_jump",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "warn",
+      "title": "GOOGL: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 35% day-over-day.",
+      "value": 0.3494022579956055,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_rank_low",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.insider_cluster.49",
+      "ticker": "GOOGL",
+      "category": "filing",
+      "severity": "info",
+      "title": "GOOGL: insider filing cluster",
+      "detail": "6 Form 4 filings in the last 5 days.",
+      "value": 6,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.56 vs its own 10-day average of 0.67.",
+      "value": 1.5555555555555556,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_jump",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "warn",
+      "title": "JPM: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 23% day-over-day.",
+      "value": 0.23099523895263674,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_low",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (low)",
+      "detail": "IV rank is 1 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.8585226256483636,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_jump",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "warn",
+      "title": "MSFT: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 32% day-over-day.",
+      "value": 0.32349309326171866,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_rank_low",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.3880481179666278,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.rsi_oversold",
+      "ticker": "NOW",
+      "category": "technical",
+      "severity": "info",
+      "title": "NOW: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 30).",
+      "value": 29.555948795197736,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 4.41 vs its own 10-day average of 0.95.",
+      "value": 4.406593406593407,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.skew_inverted",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "warn",
+      "title": "NUGT: IV skew flipped inverted",
+      "detail": "Call-side IV runs 16 points above put-side IV at the wings -- inverted skew (speculative upside chasing).",
+      "value": null,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.volume_spike",
+      "ticker": "NVDA",
+      "category": "technical",
+      "severity": "info",
+      "title": "NVDA: volume spike",
+      "detail": "10-day average volume is 2.3x the prior 50-day baseline.",
+      "value": 2.302828671845497,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.iv_jump",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "warn",
+      "title": "NVDA: ATM IV jumped",
+      "detail": "ATM IV moved from 1% to 53% day-over-day.",
+      "value": 0.5325364129638672,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.iv_rank_low",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "info",
+      "title": "NVDA: IV rank extreme (low)",
+      "detail": "IV rank is 1 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.510163411717816,
+      "ctx": {}
+    },
+    {
+      "key": "SOXL.volume_spike",
+      "ticker": "SOXL",
+      "category": "technical",
+      "severity": "info",
+      "title": "SOXL: volume spike",
+      "detail": "10-day average volume is 2.9x the prior 50-day baseline.",
+      "value": 2.856432919220062,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_jump",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 44% day-over-day.",
+      "value": 0.44351752777099607,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_rank_low",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: IV rank extreme (low)",
+      "detail": "IV rank is 0 (88 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.27939232170030176,
+      "ctx": {}
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.21 vs its own 10-day average of 0.90.",
+      "value": 0.2087912087912088,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_jump",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: ATM IV jumped",
+      "detail": "ATM IV moved from 2% to 77% day-over-day.",
+      "value": 0.773439765625,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 0 (26 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 3.06 vs its own 10-day average of 1.18.",
+      "value": 3.0597643097643097,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_jump",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 26% day-over-day.",
+      "value": 0.2560499200439453,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 0 (26 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "AAPL.iv_jump",
+    "AMZN.unusual_activity.AMZN261231P00200000",
+    "AMZN.iv_jump",
+    "BMNR.iv_jump",
+    "BRK-B.iv_jump",
+    "GLD.iv_jump",
+    "GOOGL.iv_jump",
+    "JPM.iv_jump",
+    "MSFT.iv_jump",
+    "NUGT.skew_inverted",
+    "NVDA.iv_jump",
+    "TSLA.iv_jump",
+    "AAPL.iv_rank_low",
+    "AMZN.pc_ratio_deviation",
+    "AMZN.iv_rank_low",
+    "BMNR.iv_rank_low",
+    "BRK-B.iv_rank_low",
+    "GLD.pc_ratio_deviation",
+    "GLD.iv_rank_low",
+    "GOOGL.iv_rank_low",
+    "JPM.iv_rank_low",
+    "MSFT.iv_rank_low",
+    "NOW.rsi_oversold",
+    "NVDA.iv_rank_low",
+    "TSLA.iv_rank_low"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}
