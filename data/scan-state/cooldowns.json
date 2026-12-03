@@ -390,7 +390,7 @@
   "SOXL.unusual_activity.SOXL261127C00145000": "2026-10-31",
   "SPCX.unusual_activity.SPCX261127P00100000": "2026-10-31",
   "SPCX.unusual_activity.SPCX261127P00025000": "2026-10-31",
-  "COIN.rsi_oversold": "2026-11-17",
+  "COIN.rsi_oversold": "2026-12-03",
   "GLD.unusual_activity.GLD261204C00375000": "2026-11-03",
   "NUGT.skew_inverted": "2026-12-02",
   "SOXL.pc_ratio_deviation": "2026-11-21",
@@ -522,5 +522,10 @@
   "AMZN.unusual_activity.AMZN261231P00200000": "2026-12-02",
   "BMNR.iv_jump": "2026-12-02",
   "BMNR.iv_rank_low": "2026-12-02",
-  "GLD.iv_jump": "2026-12-02"
+  "GLD.iv_jump": "2026-12-02",
+  "AMZN.unusual_activity.AMZN261231P00235000": "2026-12-03",
+  "SOXL.unusual_activity.SOXL261231C00055000": "2026-12-03",
+  "TSLA.golden_cross": "2026-12-03",
+  "TSLA.unusual_activity.TSLA261231C00440000": "2026-12-03",
+  "TSLA.unusual_activity.TSLA261231P00420000": "2026-12-03"
 }
