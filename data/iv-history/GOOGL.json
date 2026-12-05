@@ -817,5 +817,14 @@
     "atm_strike": 290.0,
     "call_iv": 1.0000000000000003e-05,
     "put_iv": 0.007822421875
+  },
+  {
+    "ticker": "GOOGL",
+    "date": "2026-12-05",
+    "expiration": 1799366400,
+    "underlying_price": 285.39,
+    "atm_strike": 285.0,
+    "call_iv": 0.3862976409912109,
+    "put_iv": 0.3605410626220703
   }
 ]
