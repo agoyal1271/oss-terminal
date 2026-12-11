@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-11",
+  "findings": [
+    {
+      "key": "AAPL.unusual_activity.AAPL270108P00345000",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "warn",
+      "title": "AAPL: unusual options activity",
+      "detail": "AAPL270108P00345000 (~30d tenor): volume 1,519 vs open interest 306 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1519,
+      "ctx": {
+        "strike": 345.0,
+        "expiration": 1799366400
+      }
+    },
+    {
+      "key": "AAPL.iv_rank_low",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (low)",
+      "detail": "IV rank is 1 (94 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.9376831412385233,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.pc_ratio_deviation",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.33 vs its own 10-day average of 0.78.",
+      "value": 0.33285391411547155,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.iv_rank_low",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: IV rank extreme (low)",
+      "detail": "IV rank is 1 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.6982978988715007,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 2 (33 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 2.2673480484134383,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.pc_ratio_deviation",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 0.72.",
+      "value": 0.26785714285714285,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_rank_low",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: IV rank extreme (low)",
+      "detail": "IV rank is 0 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.20829265117490076,
+      "ctx": {}
+    },
+    {
+      "key": "COIN.pc_ratio_deviation",
+      "ticker": "COIN",
+      "category": "options",
+      "severity": "info",
+      "title": "COIN: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 4.01 vs its own 10-day average of 1.33.",
+      "value": 4.009950248756219,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 1 (33 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 1.0949904188338353,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_rank_low",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: IV rank extreme (low)",
+      "detail": "IV rank is 1 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.7285026668401198,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 3.61 vs its own 10-day average of 2.19.",
+      "value": 3.6121951219512196,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_low",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (low)",
+      "detail": "IV rank is 1 (94 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 1.0001786033220221,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.pc_ratio_deviation",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.95 vs its own 10-day average of 0.51.",
+      "value": 0.95,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_rank_low",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: IV rank extreme (low)",
+      "detail": "IV rank is 0 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.3880481179666278,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.insider_cluster.50",
+      "ticker": "MSFT",
+      "category": "filing",
+      "severity": "info",
+      "title": "MSFT: insider filing cluster",
+      "detail": "12 Form 4 filings in the last 5 days.",
+      "value": 12,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.new_52w_low",
+      "ticker": "NOW",
+      "category": "technical",
+      "severity": "warn",
+      "title": "NOW: new 52-week low",
+      "detail": "Closed at 79.95, below the prior 52-week low of 81.24.",
+      "value": 79.94999694824219,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.pc_ratio_deviation",
+      "ticker": "NOW",
+      "category": "options",
+      "severity": "info",
+      "title": "NOW: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.34 vs its own 10-day average of 0.71.",
+      "value": 0.33945686900958466,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.skew_inverted",
+      "ticker": "NOW",
+      "category": "options",
+      "severity": "warn",
+      "title": "NOW: IV skew flipped inverted",
+      "detail": "Call-side IV runs 4 points above put-side IV at the wings -- inverted skew (speculative upside chasing).",
+      "value": null,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 10.55 vs its own 10-day average of 29.19.",
+      "value": 10.545454545454545,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.iv_rank_low",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "info",
+      "title": "NVDA: IV rank extreme (low)",
+      "detail": "IV rank is 1 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.7632980838037688,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.insider_cluster.50",
+      "ticker": "NVDA",
+      "category": "filing",
+      "severity": "info",
+      "title": "NVDA: insider filing cluster",
+      "detail": "6 Form 4 filings in the last 5 days.",
+      "value": 6,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.insider_cluster.50",
+      "ticker": "SNOW",
+      "category": "filing",
+      "severity": "info",
+      "title": "SNOW: insider filing cluster",
+      "detail": "10 Form 4 filings in the last 5 days.",
+      "value": 10,
+      "ctx": {}
+    },
+    {
+      "key": "SOXL.pc_ratio_deviation",
+      "ticker": "SOXL",
+      "category": "options",
+      "severity": "info",
+      "title": "SOXL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 3.22 vs its own 10-day average of 1.52.",
+      "value": 3.221120984278879,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_jump",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 0% day-over-day.",
+      "value": 0.0039162109375,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_rank_low",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: IV rank extreme (low)",
+      "detail": "IV rank is 0 (95 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.27939232170030176,
+      "ctx": {}
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 2 (33 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 2.2673480484134383,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 1 (33 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 1.0949904188338353,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "AAPL.unusual_activity.AAPL270108P00345000",
+    "NOW.new_52w_low",
+    "NOW.skew_inverted",
+    "NVDA.insider_cluster.50",
+    "SNOW.insider_cluster.50"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}

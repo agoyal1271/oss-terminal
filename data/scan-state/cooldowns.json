@@ -317,7 +317,7 @@
   "AMZN.unusual_activity.AMZN261106C00260000": "2026-10-08",
   "GLD.unusual_activity.GLD261106C00382000": "2026-10-08",
   "GLD.unusual_activity.GLD261106C00388000": "2026-10-08",
-  "NOW.skew_inverted": "2026-12-08",
+  "NOW.skew_inverted": "2026-12-11",
   "NVDA.unusual_activity.NVDA261106P00125000": "2026-10-08",
   "AAPL.unusual_activity.AAPL261106C00340000": "2026-10-10",
   "NVDA.unusual_activity.NVDA261106P00120000": "2026-10-10",
@@ -570,5 +570,9 @@
   "SOXL.unusual_activity.SOXL270108P00015000": "2026-12-09",
   "AMZN.unusual_activity.AMZN270108P00215000": "2026-12-10",
   "COIN.unusual_activity.COIN270108P00055000": "2026-12-10",
-  "SNOW.unusual_activity.SNOW270108P00290000": "2026-12-10"
+  "SNOW.unusual_activity.SNOW270108P00290000": "2026-12-10",
+  "AAPL.unusual_activity.AAPL270108P00345000": "2026-12-11",
+  "NOW.new_52w_low": "2026-12-11",
+  "NVDA.insider_cluster.50": "2026-12-11",
+  "SNOW.insider_cluster.50": "2026-12-11"
 }
