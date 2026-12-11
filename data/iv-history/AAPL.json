@@ -844,5 +844,14 @@
     "atm_strike": 350.0,
     "call_iv": 1.0000000000000003e-05,
     "put_iv": 0.007822421875
+  },
+  {
+    "ticker": "AAPL",
+    "date": "2026-12-11",
+    "expiration": 1799366400,
+    "underlying_price": 341.43,
+    "atm_strike": 340.0,
+    "call_iv": 1.0000000000000003e-05,
+    "put_iv": 0.0039162109375
   }
 ]
