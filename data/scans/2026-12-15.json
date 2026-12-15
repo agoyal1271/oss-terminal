@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-15",
+  "findings": [
+    {
+      "key": "AAPL.iv_rank_high",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (high)",
+      "detail": "IV rank is 80 (96 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.02539558507522,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.pc_ratio_deviation",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.61 vs its own 10-day average of 0.77.",
+      "value": 1.6064046579330422,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.rsi_oversold",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "info",
+      "title": "BMNR: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 29).",
+      "value": 29.409123832600216,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.new_52w_low",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "warn",
+      "title": "BMNR: new 52-week low",
+      "detail": "Closed at 10.97, below the prior 52-week low of 11.03.",
+      "value": 10.968099594116211,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.65 vs its own 10-day average of 0.59.",
+      "value": 1.6453794139744553,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.skew_inverted",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: IV skew flipped inverted",
+      "detail": "Call-side IV runs 11 points above put-side IV at the wings -- inverted skew (speculative upside chasing).",
+      "value": null,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 97 (35 days of history) -- premium is rich relative to its own recent range.",
+      "value": 96.83490517273444,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.pc_ratio_deviation",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.19 vs its own 10-day average of 0.64.",
+      "value": 1.1882845188284519,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_rank_high",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: IV rank extreme (high)",
+      "detail": "IV rank is 84 (97 days of history) -- premium is rich relative to its own recent range.",
+      "value": 83.65553602811953,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_high",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (high)",
+      "detail": "IV rank is 81 (35 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.91066703166348,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.pc_ratio_deviation",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.07 vs its own 10-day average of 0.36.",
+      "value": 1.0730679156908665,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_rank_high",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: IV rank extreme (high)",
+      "detail": "IV rank is 85 (97 days of history) -- premium is rich relative to its own recent range.",
+      "value": 85.43645115129439,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.82 vs its own 10-day average of 2.62.",
+      "value": 0.8218788125254168,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_high",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (high)",
+      "detail": "IV rank is 93 (96 days of history) -- premium is rich relative to its own recent range.",
+      "value": 93.0523307733524,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.pc_ratio_deviation",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.82 vs its own 10-day average of 0.50.",
+      "value": 0.8236347358997315,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_rank_high",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: IV rank extreme (high)",
+      "detail": "IV rank is 81 (97 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.98887595395162,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.insider_cluster.51",
+      "ticker": "MSFT",
+      "category": "filing",
+      "severity": "info",
+      "title": "MSFT: insider filing cluster",
+      "detail": "11 Form 4 filings in the last 5 days.",
+      "value": 11,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.death_cross",
+      "ticker": "NOW",
+      "category": "technical",
+      "severity": "warn",
+      "title": "NOW: death cross",
+      "detail": "50-day SMA just crossed below the 200-day SMA -- bearish trend structure forming.",
+      "value": 111.59840057373047,
+      "ctx": {
+        "sma50": 111.59840057373047,
+        "sma200": 111.72055019378662
+      }
+    },
+    {
+      "key": "NOW.pc_ratio_deviation",
+      "ticker": "NOW",
+      "category": "options",
+      "severity": "info",
+      "title": "NOW: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.78 vs its own 10-day average of 0.57.",
+      "value": 1.7807853602744947,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.38 vs its own 10-day average of 30.89.",
+      "value": 0.3780617678381257,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.new_52w_low",
+      "ticker": "NVDA",
+      "category": "technical",
+      "severity": "warn",
+      "title": "NVDA: new 52-week low",
+      "detail": "Closed at 122.53, below the prior 52-week low of 123.54.",
+      "value": 122.52999877929688,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.unusual_activity.NVDA270115P00215000",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "warn",
+      "title": "NVDA: unusual options activity",
+      "detail": "NVDA270115P00215000 (~30d tenor): volume 21,298 vs open interest 4,248 -- new positioning, not just today's expiring weekly noise.",
+      "value": 21298,
+      "ctx": {
+        "strike": 215.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "NVDA.unusual_activity.NVDA270115P00230000",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "warn",
+      "title": "NVDA: unusual options activity",
+      "detail": "NVDA270115P00230000 (~30d tenor): volume 8,595 vs open interest 2,328 -- new positioning, not just today's expiring weekly noise.",
+      "value": 8595,
+      "ctx": {
+        "strike": 230.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "NVDA.pc_ratio_deviation",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "info",
+      "title": "NVDA: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.96 vs its own 10-day average of 0.41.",
+      "value": 1.9568563138640092,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.insider_cluster.51",
+      "ticker": "NVDA",
+      "category": "filing",
+      "severity": "info",
+      "title": "NVDA: insider filing cluster",
+      "detail": "10 Form 4 filings in the last 5 days.",
+      "value": 10,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.insider_cluster.51",
+      "ticker": "SNOW",
+      "category": "filing",
+      "severity": "info",
+      "title": "SNOW: insider filing cluster",
+      "detail": "10 Form 4 filings in the last 5 days.",
+      "value": 10,
+      "ctx": {}
+    },
+    {
+      "key": "SOXL.pc_ratio_deviation",
+      "ticker": "SOXL",
+      "category": "options",
+      "severity": "info",
+      "title": "SOXL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.58 vs its own 10-day average of 1.85.",
+      "value": 0.5750980392156863,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.unusual_activity.TSLA270115P00640000",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: unusual options activity",
+      "detail": "TSLA270115P00640000 (~30d tenor): volume 3,542 vs open interest 0 -- new positioning, not just today's expiring weekly noise.",
+      "value": 3542,
+      "ctx": {
+        "strike": 640.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "TSLA.pc_ratio_deviation",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.88 vs its own 10-day average of 0.41.",
+      "value": 0.8787406123627961,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_rank_high",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: IV rank extreme (high)",
+      "detail": "IV rank is 81 (97 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.89904457804272,
+      "ctx": {}
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.rsi_oversold",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "info",
+      "title": "BMNR: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 29).",
+      "value": 29.409123832600216,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.new_52w_low",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "warn",
+      "title": "BMNR: new 52-week low",
+      "detail": "Closed at 10.97, below the prior 52-week low of 11.03.",
+      "value": 10.968099594116211,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.65 vs its own 10-day average of 0.59.",
+      "value": 1.6453794139744553,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.skew_inverted",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: IV skew flipped inverted",
+      "detail": "Call-side IV runs 11 points above put-side IV at the wings -- inverted skew (speculative upside chasing).",
+      "value": null,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 97 (35 days of history) -- premium is rich relative to its own recent range.",
+      "value": 96.83490517273444,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_high",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (high)",
+      "detail": "IV rank is 81 (35 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.91066703166348,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "BMNR.new_52w_low",
+    "BMNR.skew_inverted",
+    "NOW.death_cross",
+    "NVDA.new_52w_low",
+    "NVDA.unusual_activity.NVDA270115P00215000",
+    "NVDA.unusual_activity.NVDA270115P00230000",
+    "TSLA.unusual_activity.TSLA270115P00640000",
+    "AAPL.iv_rank_high",
+    "BMNR.rsi_oversold",
+    "BMNR.pc_ratio_deviation",
+    "BMNR.iv_rank_high",
+    "BRK-B.pc_ratio_deviation",
+    "BRK-B.iv_rank_high",
+    "GLD.iv_rank_high",
+    "GOOGL.pc_ratio_deviation",
+    "JPM.pc_ratio_deviation",
+    "JPM.iv_rank_high",
+    "MSFT.pc_ratio_deviation",
+    "MSFT.iv_rank_high",
+    "MSFT.insider_cluster.51",
+    "NOW.pc_ratio_deviation",
+    "NVDA.pc_ratio_deviation",
+    "NVDA.insider_cluster.51",
+    "SNOW.insider_cluster.51",
+    "SOXL.pc_ratio_deviation",
+    "TSLA.pc_ratio_deviation"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}
