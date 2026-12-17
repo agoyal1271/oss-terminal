@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-17",
+  "findings": [
+    {
+      "key": "AAPL.iv_jump",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "warn",
+      "title": "AAPL: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 27% day-over-day.",
+      "value": 0.2699352792358398,
+      "ctx": {}
+    },
+    {
+      "key": "AAPL.iv_rank_low",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (low)",
+      "detail": "IV rank is 1 (98 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.9376831412385233,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.iv_jump",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "warn",
+      "title": "AMZN: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 37% day-over-day.",
+      "value": 0.3732667654418945,
+      "ctx": {}
+    },
+    {
+      "key": "AMZN.iv_rank_low",
+      "ticker": "AMZN",
+      "category": "options",
+      "severity": "info",
+      "title": "AMZN: IV rank extreme (low)",
+      "detail": "IV rank is 0 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.3489748862715772,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.rsi_oversold",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "info",
+      "title": "BMNR: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 29).",
+      "value": 29.061494008910103,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.new_52w_low",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "warn",
+      "title": "BMNR: new 52-week low",
+      "detail": "Closed at 10.86, below the prior 52-week low of 11.03.",
+      "value": 10.859999656677246,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.unusual_activity.BMNR270115C00009000",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: unusual options activity",
+      "detail": "BMNR270115C00009000 (~30d tenor): volume 1,837 vs open interest 40 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1837,
+      "ctx": {
+        "strike": 9.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "BMNR.iv_jump",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: ATM IV jumped",
+      "detail": "ATM IV moved from 1% to 97% day-over-day.",
+      "value": 0.973633076171875,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 0 (37 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_jump",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "warn",
+      "title": "BRK-B: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 17% day-over-day.",
+      "value": 0.17284457534790038,
+      "ctx": {}
+    },
+    {
+      "key": "BRK-B.iv_rank_low",
+      "ticker": "BRK-B",
+      "category": "options",
+      "severity": "info",
+      "title": "BRK-B: IV rank extreme (low)",
+      "detail": "IV rank is 0 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "COIN.new_52w_low",
+      "ticker": "COIN",
+      "category": "technical",
+      "severity": "warn",
+      "title": "COIN: new 52-week low",
+      "detail": "Closed at 90.30, below the prior 52-week low of 90.32.",
+      "value": 90.30000305175781,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_jump",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 27% day-over-day.",
+      "value": 0.27342950698852536,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 0 (37 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.unusual_activity.GOOGL270115P00220000",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "warn",
+      "title": "GOOGL: unusual options activity",
+      "detail": "GOOGL270115P00220000 (~30d tenor): volume 32,085 vs open interest 3,187 -- new positioning, not just today's expiring weekly noise.",
+      "value": 32085,
+      "ctx": {
+        "strike": 220.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "GOOGL.pc_ratio_deviation",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.64 vs its own 10-day average of 0.56.",
+      "value": 1.6382210615254629,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_jump",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "warn",
+      "title": "GOOGL: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 40% day-over-day.",
+      "value": 0.4042417974853515,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.iv_rank_low",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: IV rank extreme (low)",
+      "detail": "IV rank is 1 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.7285026668401198,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.insider_cluster.51",
+      "ticker": "GOOGL",
+      "category": "filing",
+      "severity": "info",
+      "title": "GOOGL: insider filing cluster",
+      "detail": "5 Form 4 filings in the last 5 days.",
+      "value": 5,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.unusual_activity.JPM270115C00315000",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "warn",
+      "title": "JPM: unusual options activity",
+      "detail": "JPM270115C00315000 (~30d tenor): volume 3,343 vs open interest 436 -- new positioning, not just today's expiring weekly noise.",
+      "value": 3343,
+      "ctx": {
+        "strike": 315.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.26 vs its own 10-day average of 2.52.",
+      "value": 0.26034835343064666,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_jump",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "warn",
+      "title": "JPM: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 33% day-over-day.",
+      "value": 0.33350275878906244,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_low",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (low)",
+      "detail": "IV rank is 0 (98 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.1428826576174317,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.pc_ratio_deviation",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.04 vs its own 10-day average of 0.58.",
+      "value": 1.0356592333778645,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_jump",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "warn",
+      "title": "MSFT: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 39% day-over-day.",
+      "value": 0.3921264401245117,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_rank_low",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: IV rank extreme (low)",
+      "detail": "IV rank is 0 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.3880481179666278,
+      "ctx": {}
+    },
+    {
+      "key": "NOW.death_cross",
+      "ticker": "NOW",
+      "category": "technical",
+      "severity": "warn",
+      "title": "NOW: death cross",
+      "detail": "50-day SMA just crossed below the 200-day SMA -- bearish trend structure forming.",
+      "value": 111.5956004333496,
+      "ctx": {
+        "sma50": 111.5956004333496,
+        "sma200": 111.7198501586914
+      }
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.50 vs its own 10-day average of 29.78.",
+      "value": 0.5,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.rsi_oversold",
+      "ticker": "NVDA",
+      "category": "technical",
+      "severity": "info",
+      "title": "NVDA: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 29).",
+      "value": 29.4241824120906,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.new_52w_low",
+      "ticker": "NVDA",
+      "category": "technical",
+      "severity": "warn",
+      "title": "NVDA: new 52-week low",
+      "detail": "Closed at 119.22, below the prior 52-week low of 123.54.",
+      "value": 119.22000122070312,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.iv_jump",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "warn",
+      "title": "NVDA: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 62% day-over-day.",
+      "value": 0.6214027117919922,
+      "ctx": {}
+    },
+    {
+      "key": "NVDA.iv_rank_low",
+      "ticker": "NVDA",
+      "category": "options",
+      "severity": "info",
+      "title": "NVDA: IV rank extreme (low)",
+      "detail": "IV rank is 0 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.2544326946012563,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.volume_spike",
+      "ticker": "SNOW",
+      "category": "technical",
+      "severity": "info",
+      "title": "SNOW: volume spike",
+      "detail": "10-day average volume is 2.0x the prior 50-day baseline.",
+      "value": 2.0281454837751536,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.insider_cluster.51",
+      "ticker": "SNOW",
+      "category": "filing",
+      "severity": "info",
+      "title": "SNOW: insider filing cluster",
+      "detail": "3 Form 4 filings in the last 5 days.",
+      "value": 3,
+      "ctx": {}
+    },
+    {
+      "key": "SOXL.pc_ratio_deviation",
+      "ticker": "SOXL",
+      "category": "options",
+      "severity": "info",
+      "title": "SOXL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.68 vs its own 10-day average of 1.84.",
+      "value": 0.6772023491724506,
+      "ctx": {}
+    },
+    {
+      "key": "SPCX.pc_ratio_deviation",
+      "ticker": "SPCX",
+      "category": "options",
+      "severity": "info",
+      "title": "SPCX: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.70 vs its own 10-day average of 0.66.",
+      "value": 1.6974639516428596,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.unusual_activity.TSLA270115P00640000",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: unusual options activity",
+      "detail": "TSLA270115P00640000 (~30d tenor): volume 3,542 vs open interest 0 -- new positioning, not just today's expiring weekly noise.",
+      "value": 3542,
+      "ctx": {
+        "strike": 640.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "TSLA.pc_ratio_deviation",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.84 vs its own 10-day average of 0.44.",
+      "value": 0.8392970839169744,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_jump",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 49% day-over-day.",
+      "value": 0.4859365371704102,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.iv_rank_low",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: IV rank extreme (low)",
+      "detail": "IV rank is 0 (99 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.27939232170030176,
+      "ctx": {}
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.rsi_oversold",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "info",
+      "title": "BMNR: RSI crossed into oversold",
+      "detail": "RSI just crossed below 30 (now 29).",
+      "value": 29.061494008910103,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.new_52w_low",
+      "ticker": "BMNR",
+      "category": "technical",
+      "severity": "warn",
+      "title": "BMNR: new 52-week low",
+      "detail": "Closed at 10.86, below the prior 52-week low of 11.03.",
+      "value": 10.859999656677246,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.unusual_activity.BMNR270115C00009000",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: unusual options activity",
+      "detail": "BMNR270115C00009000 (~30d tenor): volume 1,837 vs open interest 40 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1837,
+      "ctx": {
+        "strike": 9.0,
+        "expiration": 1799971200
+      }
+    },
+    {
+      "key": "BMNR.iv_jump",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "warn",
+      "title": "BMNR: ATM IV jumped",
+      "detail": "ATM IV moved from 1% to 97% day-over-day.",
+      "value": 0.973633076171875,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_low",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (low)",
+      "detail": "IV rank is 0 (37 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_jump",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: ATM IV jumped",
+      "detail": "ATM IV moved from 0% to 27% day-over-day.",
+      "value": 0.27342950698852536,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_low",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (low)",
+      "detail": "IV rank is 0 (37 days of history) -- premium is cheap relative to its own recent range.",
+      "value": 0.0,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "AAPL.iv_jump",
+    "AMZN.iv_jump",
+    "BMNR.unusual_activity.BMNR270115C00009000",
+    "BMNR.iv_jump",
+    "BRK-B.iv_jump",
+    "COIN.new_52w_low",
+    "GLD.iv_jump",
+    "GOOGL.unusual_activity.GOOGL270115P00220000",
+    "GOOGL.iv_jump",
+    "JPM.unusual_activity.JPM270115C00315000",
+    "JPM.iv_jump",
+    "MSFT.iv_jump",
+    "NVDA.iv_jump",
+    "TSLA.iv_jump",
+    "AAPL.iv_rank_low",
+    "AMZN.iv_rank_low",
+    "BMNR.iv_rank_low",
+    "BRK-B.iv_rank_low",
+    "GLD.iv_rank_low",
+    "GOOGL.iv_rank_low",
+    "GOOGL.insider_cluster.51",
+    "JPM.iv_rank_low",
+    "MSFT.iv_rank_low",
+    "NVDA.rsi_oversold",
+    "NVDA.iv_rank_low",
+    "SPCX.pc_ratio_deviation",
+    "TSLA.iv_rank_low"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}
