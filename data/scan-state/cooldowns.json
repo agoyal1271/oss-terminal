@@ -125,7 +125,7 @@
   "NVDA.unusual_activity.NVDA260911P00150000": "2026-08-10",
   "TSLA.pc_ratio_deviation": "2026-12-15",
   "AMZN.unusual_activity.AMZN260911P00240000": "2026-08-11",
-  "AMZN.pc_ratio_deviation": "2026-12-09",
+  "AMZN.pc_ratio_deviation": "2026-12-18",
   "BRK-B.8k.0001193125-26-344495": "2026-08-11",
   "GOOGL.unusual_activity.GOOGL260911P00330000": "2026-08-11",
   "GOOGL.unusual_activity.GOOGL260911P00325000": "2026-08-11",
@@ -584,7 +584,7 @@
   "NVDA.unusual_activity.NVDA270115P00230000": "2026-12-15",
   "NVDA.insider_cluster.51": "2026-12-15",
   "SNOW.insider_cluster.51": "2026-12-15",
-  "TSLA.unusual_activity.TSLA270115P00640000": "2026-12-15",
+  "TSLA.unusual_activity.TSLA270115P00640000": "2026-12-18",
   "COIN.unusual_activity.COIN270115P00230000": "2026-12-16",
   "COIN.unusual_activity.COIN270115P00250000": "2026-12-16",
   "GLD.unusual_activity.GLD270115P00425000": "2026-12-16",
@@ -606,5 +606,9 @@
   "NOW.unusual_activity.NOW270115P00140000": "2026-12-17",
   "NVDA.unusual_activity.NVDA270115P00210000": "2026-12-17",
   "TSLA.unusual_activity.TSLA270115P00395000": "2026-12-17",
-  "TSLA.unusual_activity.TSLA270115P00500000": "2026-12-17"
+  "TSLA.unusual_activity.TSLA270115P00500000": "2026-12-17",
+  "COIN.unusual_activity.COIN270115C00095000": "2026-12-18",
+  "NOW.unusual_activity.NOW270115C00082000": "2026-12-18",
+  "NVDA.unusual_activity.NVDA270115P00225000": "2026-12-18",
+  "NVDA.unusual_activity.NVDA270115P00260000": "2026-12-18"
 }
