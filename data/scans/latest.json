@@ -1,24 +1,12 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "findings": [
     {
-      "key": "AAPL.term_structure_backwardation",
-      "ticker": "AAPL",
+      "key": "BMNR.term_structure_backwardation",
+      "ticker": "BMNR",
       "category": "options",
       "severity": "warn",
-      "title": "AAPL: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
-      "ctx": {
-        "spike_expiration": 1798070400
-      }
-    },
-    {
-      "key": "AMZN.term_structure_backwardation",
-      "ticker": "AMZN",
-      "category": "options",
-      "severity": "warn",
-      "title": "AMZN: IV term structure flipped into backwardation",
+      "title": "BMNR: IV term structure flipped into backwardation",
       "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
       "value": null,
       "ctx": {
@@ -31,8 +19,8 @@
       "category": "options",
       "severity": "info",
       "title": "BRK-B: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.48 vs its own 10-day average of 0.66.",
-      "value": 1.4776536312849162,
+      "detail": "Put/call volume ratio is 1.49 vs its own 10-day average of 0.79.",
+      "value": 1.4938271604938271,
       "ctx": {}
     },
     {
@@ -41,9 +29,60 @@
       "category": "options",
       "severity": "info",
       "title": "COIN: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.48 vs its own 10-day average of 2.32.",
-      "value": 0.48024316109422494,
+      "detail": "Put/call volume ratio is 0.15 vs its own 10-day average of 2.21.",
+      "value": 0.1507177033492823,
       "ctx": {}
+    },
+    {
+      "key": "COIN.term_structure_backwardation",
+      "ticker": "COIN",
+      "category": "options",
+      "severity": "warn",
+      "title": "COIN: IV term structure flipped into backwardation",
+      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
+      "value": null,
+      "ctx": {
+        "spike_expiration": 1798070400
+      }
+    },
+    {
+      "key": "GLD.unusual_activity.GLD270122C00400000",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00400000 (~30d tenor): volume 1,012 vs open interest 304 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1012,
+      "ctx": {
+        "strike": 400.0,
+        "expiration": 1800576000
+      }
+    },
+    {
+      "key": "GLD.unusual_activity.GLD270122C00351000",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00351000 (~30d tenor): volume 1,010 vs open interest 270 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1010,
+      "ctx": {
+        "strike": 351.0,
+        "expiration": 1800576000
+      }
+    },
+    {
+      "key": "GLD.unusual_activity.GLD270122C00346000",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00346000 (~30d tenor): volume 1,002 vs open interest 33 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1002,
+      "ctx": {
+        "strike": 346.0,
+        "expiration": 1800576000
+      }
     },
     {
       "key": "GLD.pc_ratio_deviation",
@@ -51,33 +90,32 @@
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.77 vs its own 10-day average of 1.76.",
-      "value": 0.767467652495379,
+      "detail": "Put/call volume ratio is 0.29 vs its own 10-day average of 1.68.",
+      "value": 0.2870176772476715,
       "ctx": {}
     },
     {
-      "key": "GLD.term_structure_backwardation",
-      "ticker": "GLD",
-      "category": "options",
+      "key": "JPM.death_cross",
+      "ticker": "JPM",
+      "category": "technical",
       "severity": "warn",
-      "title": "GLD: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
+      "title": "JPM: death cross",
+      "detail": "50-day SMA just crossed below the 200-day SMA -- bearish trend structure forming.",
+      "value": 325.3955987548828,
       "ctx": {
-        "spike_expiration": 1798070400
+        "sma50": 325.3955987548828,
+        "sma200": 325.8722500610352
       }
     },
     {
-      "key": "GOOGL.term_structure_backwardation",
-      "ticker": "GOOGL",
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
       "category": "options",
-      "severity": "warn",
-      "title": "GOOGL: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
-      "ctx": {
-        "spike_expiration": 1798070400
-      }
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.01 vs its own 10-day average of 2.18.",
+      "value": 1.0061919504643964,
+      "ctx": {}
     },
     {
       "key": "JPM.iv_rank_high",
@@ -85,34 +123,9 @@
       "category": "options",
       "severity": "info",
       "title": "JPM: IV rank extreme (high)",
-      "detail": "IV rank is 81 (101 days of history) -- premium is rich relative to its own recent range.",
-      "value": 80.9073048758707,
+      "detail": "IV rank is 82 (102 days of history) -- premium is rich relative to its own recent range.",
+      "value": 81.52348633684588,
       "ctx": {}
-    },
-    {
-      "key": "MSFT.term_structure_backwardation",
-      "ticker": "MSFT",
-      "category": "options",
-      "severity": "warn",
-      "title": "MSFT: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
-      "ctx": {
-        "spike_expiration": 1798070400
-      }
-    },
-    {
-      "key": "NOW.unusual_activity.NOW270122P00065000",
-      "ticker": "NOW",
-      "category": "options",
-      "severity": "warn",
-      "title": "NOW: unusual options activity",
-      "detail": "NOW270122P00065000 (~30d tenor): volume 1,084 vs open interest 282 -- new positioning, not just today's expiring weekly noise.",
-      "value": 1084,
-      "ctx": {
-        "strike": 65.0,
-        "expiration": 1800576000
-      }
     },
     {
       "key": "NOW.pc_ratio_deviation",
@@ -120,8 +133,8 @@
       "category": "options",
       "severity": "info",
       "title": "NOW: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 3.00 vs its own 10-day average of 1.17.",
-      "value": 3.0,
+      "detail": "Put/call volume ratio is 0.59 vs its own 10-day average of 1.33.",
+      "value": 0.5861561119293078,
       "ctx": {}
     },
     {
@@ -130,55 +143,40 @@
       "category": "options",
       "severity": "info",
       "title": "NUGT: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.35 vs its own 10-day average of 15.45.",
-      "value": 0.35119047619047616,
+      "detail": "Put/call volume ratio is 0.32 vs its own 10-day average of 9.25.",
+      "value": 0.3224043715846995,
       "ctx": {}
     },
     {
-      "key": "NVDA.unusual_activity.NVDA270122C00230000",
+      "key": "NVDA.pc_ratio_deviation",
       "ticker": "NVDA",
       "category": "options",
-      "severity": "warn",
-      "title": "NVDA: unusual options activity",
-      "detail": "NVDA270122C00230000 (~30d tenor): volume 1,377 vs open interest 81 -- new positioning, not just today's expiring weekly noise.",
-      "value": 1377,
-      "ctx": {
-        "strike": 230.0,
-        "expiration": 1800576000
-      }
-    },
-    {
-      "key": "NVDA.term_structure_backwardation",
-      "ticker": "NVDA",
-      "category": "options",
-      "severity": "warn",
-      "title": "NVDA: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
-      "ctx": {
-        "spike_expiration": 1798070400
-      }
-    },
-    {
-      "key": "SNOW.insider_cluster.52",
-      "ticker": "SNOW",
-      "category": "filing",
       "severity": "info",
-      "title": "SNOW: insider filing cluster",
-      "detail": "7 Form 4 filings in the last 5 days.",
-      "value": 7,
+      "title": "NVDA: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.29 vs its own 10-day average of 0.61.",
+      "value": 0.2901528145953532,
       "ctx": {}
     },
     {
-      "key": "SPCX.unusual_activity.SPCX270122P00150000",
-      "ticker": "SPCX",
+      "key": "SNOW.pc_ratio_deviation",
+      "ticker": "SNOW",
+      "category": "options",
+      "severity": "info",
+      "title": "SNOW: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.63 vs its own 10-day average of 1.57.",
+      "value": 0.6296296296296297,
+      "ctx": {}
+    },
+    {
+      "key": "SOXL.unusual_activity.SOXL270122C00045000",
+      "ticker": "SOXL",
       "category": "options",
       "severity": "warn",
-      "title": "SPCX: unusual options activity",
-      "detail": "SPCX270122P00150000 (~30d tenor): volume 1,283 vs open interest 423 -- new positioning, not just today's expiring weekly noise.",
-      "value": 1283,
+      "title": "SOXL: unusual options activity",
+      "detail": "SOXL270122C00045000 (~30d tenor): volume 4,404 vs open interest 919 -- new positioning, not just today's expiring weekly noise.",
+      "value": 4404,
       "ctx": {
-        "strike": 150.0,
+        "strike": 45.0,
         "expiration": 1800576000
       }
     },
@@ -188,16 +186,28 @@
       "category": "options",
       "severity": "info",
       "title": "SPCX: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.83 vs its own 10-day average of 0.72.",
-      "value": 1.8313669064748201,
+      "detail": "Put/call volume ratio is 1.66 vs its own 10-day average of 0.85.",
+      "value": 1.6565442561205272,
       "ctx": {}
     },
     {
-      "key": "SPCX.term_structure_backwardation",
-      "ticker": "SPCX",
+      "key": "TSLA.pc_ratio_deviation",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.08 vs its own 10-day average of 0.64.",
+      "value": 1.0778938207136641,
+      "ctx": {}
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.term_structure_backwardation",
+      "ticker": "BMNR",
       "category": "options",
       "severity": "warn",
-      "title": "SPCX: IV term structure flipped into backwardation",
+      "title": "BMNR: IV term structure flipped into backwardation",
       "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
       "value": null,
       "ctx": {
@@ -205,59 +215,67 @@
       }
     },
     {
-      "key": "TSLA.term_structure_backwardation",
-      "ticker": "TSLA",
+      "key": "GLD.unusual_activity.GLD270122C00400000",
+      "ticker": "GLD",
       "category": "options",
       "severity": "warn",
-      "title": "TSLA: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00400000 (~30d tenor): volume 1,012 vs open interest 304 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1012,
       "ctx": {
-        "spike_expiration": 1798070400
+        "strike": 400.0,
+        "expiration": 1800576000
       }
-    }
-  ],
-  "subscribed_findings": [
+    },
+    {
+      "key": "GLD.unusual_activity.GLD270122C00351000",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00351000 (~30d tenor): volume 1,010 vs open interest 270 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1010,
+      "ctx": {
+        "strike": 351.0,
+        "expiration": 1800576000
+      }
+    },
+    {
+      "key": "GLD.unusual_activity.GLD270122C00346000",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "warn",
+      "title": "GLD: unusual options activity",
+      "detail": "GLD270122C00346000 (~30d tenor): volume 1,002 vs open interest 33 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1002,
+      "ctx": {
+        "strike": 346.0,
+        "expiration": 1800576000
+      }
+    },
     {
       "key": "GLD.pc_ratio_deviation",
       "ticker": "GLD",
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.77 vs its own 10-day average of 1.76.",
-      "value": 0.767467652495379,
+      "detail": "Put/call volume ratio is 0.29 vs its own 10-day average of 1.68.",
+      "value": 0.2870176772476715,
       "ctx": {}
-    },
-    {
-      "key": "GLD.term_structure_backwardation",
-      "ticker": "GLD",
-      "category": "options",
-      "severity": "warn",
-      "title": "GLD: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798070400 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
-      "ctx": {
-        "spike_expiration": 1798070400
-      }
     }
   ],
   "posted": [
-    "AAPL.term_structure_backwardation",
-    "AMZN.term_structure_backwardation",
-    "GLD.term_structure_backwardation",
-    "GOOGL.term_structure_backwardation",
-    "MSFT.term_structure_backwardation",
-    "NOW.unusual_activity.NOW270122P00065000",
-    "NVDA.unusual_activity.NVDA270122C00230000",
-    "NVDA.term_structure_backwardation",
-    "SPCX.unusual_activity.SPCX270122P00150000",
-    "SPCX.term_structure_backwardation",
-    "TSLA.term_structure_backwardation",
-    "BRK-B.pc_ratio_deviation",
-    "JPM.iv_rank_high",
-    "NOW.pc_ratio_deviation",
-    "NUGT.pc_ratio_deviation",
-    "SNOW.insider_cluster.52"
+    "BMNR.term_structure_backwardation",
+    "COIN.term_structure_backwardation",
+    "GLD.unusual_activity.GLD270122C00400000",
+    "GLD.unusual_activity.GLD270122C00351000",
+    "GLD.unusual_activity.GLD270122C00346000",
+    "JPM.death_cross",
+    "SOXL.unusual_activity.SOXL270122C00045000",
+    "JPM.pc_ratio_deviation",
+    "NVDA.pc_ratio_deviation",
+    "SNOW.pc_ratio_deviation",
+    "TSLA.pc_ratio_deviation"
   ],
   "scan_errors": [],
   "tickers_scanned": [
