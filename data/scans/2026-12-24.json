@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-24",
+  "findings": [
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 83 (42 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.61649451406463,
+      "ctx": {}
+    },
+    {
+      "key": "COIN.pc_ratio_deviation",
+      "ticker": "COIN",
+      "category": "options",
+      "severity": "info",
+      "title": "COIN: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.70 vs its own 10-day average of 2.01.",
+      "value": 0.7020408163265306,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.60 vs its own 10-day average of 1.54.",
+      "value": 0.5997679814385151,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.pc_ratio_deviation",
+      "ticker": "GOOGL",
+      "category": "options",
+      "severity": "info",
+      "title": "GOOGL: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.38 vs its own 10-day average of 0.88.",
+      "value": 0.37758830694275275,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.pc_ratio_deviation",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.43 vs its own 10-day average of 1.54.",
+      "value": 0.4273204903677758,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_high",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (high)",
+      "detail": "IV rank is 83 (103 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.88980175031256,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.54 vs its own 10-day average of 3.05.",
+      "value": 0.543859649122807,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.pc_ratio_deviation",
+      "ticker": "SNOW",
+      "category": "options",
+      "severity": "info",
+      "title": "SNOW: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.37 vs its own 10-day average of 1.57.",
+      "value": 0.3715083798882682,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.insider_cluster.52",
+      "ticker": "SNOW",
+      "category": "filing",
+      "severity": "info",
+      "title": "SNOW: insider filing cluster",
+      "detail": "7 Form 4 filings in the last 5 days.",
+      "value": 7,
+      "ctx": {}
+    },
+    {
+      "key": "SPCX.unusual_activity.SPCX270122P00165000",
+      "ticker": "SPCX",
+      "category": "options",
+      "severity": "warn",
+      "title": "SPCX: unusual options activity",
+      "detail": "SPCX270122P00165000 (~30d tenor): volume 1,954 vs open interest 608 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1954,
+      "ctx": {
+        "strike": 165.0,
+        "expiration": 1800576000
+      }
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 83 (42 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.61649451406463,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.60 vs its own 10-day average of 1.54.",
+      "value": 0.5997679814385151,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "SPCX.unusual_activity.SPCX270122P00165000",
+    "BMNR.iv_rank_high",
+    "COIN.pc_ratio_deviation",
+    "GLD.pc_ratio_deviation",
+    "GOOGL.pc_ratio_deviation"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}
