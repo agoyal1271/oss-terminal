@@ -16,7 +16,7 @@
   "TSLA.unusual_activity.TSLA260828C00310000": "2026-07-27",
   "TSLA.unusual_activity.TSLA260828P00200000": "2026-07-27",
   "AAPL.unusual_activity.AAPL260828P00320000": "2026-07-28",
-  "AAPL.iv_rank_high": "2026-12-15",
+  "AAPL.iv_rank_high": "2027-01-01",
   "AMZN.iv_rank_low": "2026-12-17",
   "BRK-B.iv_rank_low": "2026-12-17",
   "GLD.unusual_activity.GLD260828C00402000": "2026-07-28",
@@ -68,7 +68,7 @@
   "AMZN.rsi_overbought": "2026-08-03",
   "AMZN.new_52w_high": "2026-08-03",
   "AMZN.unusual_activity.AMZN260904P00260000": "2026-08-03",
-  "BMNR.pc_ratio_deviation": "2026-12-25",
+  "BMNR.pc_ratio_deviation": "2027-01-01",
   "COIN.pc_ratio_deviation": "2026-12-24",
   "GLD.unusual_activity.GLD260904C00405000": "2026-08-03",
   "GLD.unusual_activity.GLD260904P00350000": "2026-08-03",
@@ -93,7 +93,7 @@
   "BRK-B.rsi_overbought": "2026-11-03",
   "BRK-B.unusual_activity.BRKB260904C00515000": "2026-08-05",
   "GOOGL.unusual_activity.GOOGL260904P00330000": "2026-08-05",
-  "MSFT.pc_ratio_deviation": "2026-12-15",
+  "MSFT.pc_ratio_deviation": "2027-01-01",
   "NVDA.unusual_activity.NVDA260904P00190000": "2026-08-05",
   "NVDA.unusual_activity.NVDA260904P00220000": "2026-08-05",
   "NVDA.unusual_activity.NVDA260904P00110000": "2026-08-05",
@@ -627,5 +627,6 @@
   "GLD.unusual_activity.GLD270129P00312000": "2026-12-30",
   "TSLA.unusual_activity.TSLA270129P00325000": "2026-12-30",
   "GOOGL.insider_cluster.53": "2026-12-31",
-  "NOW.unusual_activity.NOW270129P00069000": "2026-12-31"
+  "NOW.unusual_activity.NOW270129P00069000": "2026-12-31",
+  "TSLA.unusual_activity.TSLA270129P00385000": "2027-01-01"
 }

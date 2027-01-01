@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-01",
+  "findings": [
+    {
+      "key": "AAPL.iv_rank_high",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (high)",
+      "detail": "IV rank is 82 (109 days of history) -- premium is rich relative to its own recent range.",
+      "value": 81.80797030670053,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "value": 0.13396127681841968,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.38031242568823,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "value": 0.271076276046645,
+      "ctx": {}
+    },
+    {
+      "key": "GOOGL.insider_cluster.53",
+      "ticker": "GOOGL",
+      "category": "filing",
+      "severity": "info",
+      "title": "GOOGL: insider filing cluster",
+      "detail": "7 Form 4 filings in the last 5 days.",
+      "value": 7,
+      "ctx": {}
+    },
+    {
+      "key": "JPM.iv_rank_high",
+      "ticker": "JPM",
+      "category": "options",
+      "severity": "info",
+      "title": "JPM: IV rank extreme (high)",
+      "detail": "IV rank is 86 (109 days of history) -- premium is rich relative to its own recent range.",
+      "value": 85.76531523486337,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.pc_ratio_deviation",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.27 vs its own 10-day average of 0.68.",
+      "value": 1.2660098522167487,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.iv_rank_high",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: IV rank extreme (high)",
+      "detail": "IV rank is 87 (110 days of history) -- premium is rich relative to its own recent range.",
+      "value": 87.15884102962102,
+      "ctx": {}
+    },
+    {
+      "key": "NUGT.pc_ratio_deviation",
+      "ticker": "NUGT",
+      "category": "options",
+      "severity": "info",
+      "title": "NUGT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.54 vs its own 10-day average of 0.85.",
+      "value": 1.5416666666666667,
+      "ctx": {}
+    },
+    {
+      "key": "SNOW.insider_cluster.53",
+      "ticker": "SNOW",
+      "category": "filing",
+      "severity": "info",
+      "title": "SNOW: insider filing cluster",
+      "detail": "3 Form 4 filings in the last 5 days.",
+      "value": 3,
+      "ctx": {}
+    },
+    {
+      "key": "TSLA.unusual_activity.TSLA270129P00385000",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "warn",
+      "title": "TSLA: unusual options activity",
+      "detail": "TSLA270129P00385000 (~30d tenor): volume 1,949 vs open interest 399 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1949,
+      "ctx": {
+        "strike": 385.0,
+        "expiration": 1801180800
+      }
+    }
+  ],
+  "subscribed_findings": [
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "value": 0.13396127681841968,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.iv_rank_high",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: IV rank extreme (high)",
+      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.38031242568823,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.pc_ratio_deviation",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "value": 0.271076276046645,
+      "ctx": {}
+    }
+  ],
+  "posted": [
+    "TSLA.unusual_activity.TSLA270129P00385000",
+    "AAPL.iv_rank_high",
+    "BMNR.pc_ratio_deviation",
+    "MSFT.pc_ratio_deviation"
+  ],
+  "scan_errors": [],
+  "tickers_scanned": [
+    "AAPL",
+    "AMZN",
+    "BMNR",
+    "BRK-B",
+    "COIN",
+    "GLD",
+    "GOOGL",
+    "JPM",
+    "MSFT",
+    "NOW",
+    "NUGT",
+    "NVDA",
+    "SNOW",
+    "SOXL",
+    "SPCX",
+    "TSLA"
+  ]
+}

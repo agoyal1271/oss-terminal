@@ -1,24 +1,34 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "findings": [
+    {
+      "key": "AAPL.iv_rank_high",
+      "ticker": "AAPL",
+      "category": "options",
+      "severity": "info",
+      "title": "AAPL: IV rank extreme (high)",
+      "detail": "IV rank is 82 (109 days of history) -- premium is rich relative to its own recent range.",
+      "value": 81.80797030670053,
+      "ctx": {}
+    },
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "value": 0.13396127681841968,
+      "ctx": {}
+    },
     {
       "key": "BMNR.iv_rank_high",
       "ticker": "BMNR",
       "category": "options",
       "severity": "info",
       "title": "BMNR: IV rank extreme (high)",
-      "detail": "IV rank is 81 (47 days of history) -- premium is rich relative to its own recent range.",
-      "value": 81.10492914845568,
-      "ctx": {}
-    },
-    {
-      "key": "BRK-B.pc_ratio_deviation",
-      "ticker": "BRK-B",
-      "category": "options",
-      "severity": "info",
-      "title": "BRK-B: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.28 vs its own 10-day average of 1.43.",
-      "value": 0.2805755395683453,
+      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.38031242568823,
       "ctx": {}
     },
     {
@@ -27,8 +37,8 @@
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.33.",
-      "value": 0.27235023041474654,
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "value": 0.271076276046645,
       "ctx": {}
     },
     {
@@ -37,18 +47,8 @@
       "category": "filing",
       "severity": "info",
       "title": "GOOGL: insider filing cluster",
-      "detail": "6 Form 4 filings in the last 5 days.",
-      "value": 6,
-      "ctx": {}
-    },
-    {
-      "key": "JPM.pc_ratio_deviation",
-      "ticker": "JPM",
-      "category": "options",
-      "severity": "info",
-      "title": "JPM: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.36 vs its own 10-day average of 0.84.",
-      "value": 1.358288770053476,
+      "detail": "7 Form 4 filings in the last 5 days.",
+      "value": 7,
       "ctx": {}
     },
     {
@@ -57,8 +57,18 @@
       "category": "options",
       "severity": "info",
       "title": "JPM: IV rank extreme (high)",
-      "detail": "IV rank is 82 (108 days of history) -- premium is rich relative to its own recent range.",
-      "value": 82.03250580460796,
+      "detail": "IV rank is 86 (109 days of history) -- premium is rich relative to its own recent range.",
+      "value": 85.76531523486337,
+      "ctx": {}
+    },
+    {
+      "key": "MSFT.pc_ratio_deviation",
+      "ticker": "MSFT",
+      "category": "options",
+      "severity": "info",
+      "title": "MSFT: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 1.27 vs its own 10-day average of 0.68.",
+      "value": 1.2660098522167487,
       "ctx": {}
     },
     {
@@ -67,31 +77,8 @@
       "category": "options",
       "severity": "info",
       "title": "MSFT: IV rank extreme (high)",
-      "detail": "IV rank is 84 (109 days of history) -- premium is rich relative to its own recent range.",
-      "value": 83.90570430733412,
-      "ctx": {}
-    },
-    {
-      "key": "NOW.unusual_activity.NOW270129P00069000",
-      "ticker": "NOW",
-      "category": "options",
-      "severity": "warn",
-      "title": "NOW: unusual options activity",
-      "detail": "NOW270129P00069000 (~30d tenor): volume 3,059 vs open interest 304 -- new positioning, not just today's expiring weekly noise.",
-      "value": 3059,
-      "ctx": {
-        "strike": 69.0,
-        "expiration": 1801180800
-      }
-    },
-    {
-      "key": "NOW.pc_ratio_deviation",
-      "ticker": "NOW",
-      "category": "options",
-      "severity": "info",
-      "title": "NOW: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 2.25 vs its own 10-day average of 1.26.",
-      "value": 2.2498476538695917,
+      "detail": "IV rank is 87 (110 days of history) -- premium is rich relative to its own recent range.",
+      "value": 87.15884102962102,
       "ctx": {}
     },
     {
@@ -100,18 +87,8 @@
       "category": "options",
       "severity": "info",
       "title": "NUGT: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.67 vs its own 10-day average of 0.73.",
-      "value": 1.6652542372881356,
-      "ctx": {}
-    },
-    {
-      "key": "SNOW.pc_ratio_deviation",
-      "ticker": "SNOW",
-      "category": "options",
-      "severity": "info",
-      "title": "SNOW: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.26 vs its own 10-day average of 0.62.",
-      "value": 0.257847533632287,
+      "detail": "Put/call volume ratio is 1.54 vs its own 10-day average of 0.85.",
+      "value": 1.5416666666666667,
       "ctx": {}
     },
     {
@@ -125,27 +102,38 @@
       "ctx": {}
     },
     {
-      "key": "TSLA.term_structure_backwardation",
+      "key": "TSLA.unusual_activity.TSLA270129P00385000",
       "ticker": "TSLA",
       "category": "options",
       "severity": "warn",
-      "title": "TSLA: IV term structure flipped into backwardation",
-      "detail": "IV spikes at expiration 1798675200 then falls back for later ones (backwardation) -- the market is pricing a specific event into that expiration, not a smooth increase in uncertainty over time.",
-      "value": null,
+      "title": "TSLA: unusual options activity",
+      "detail": "TSLA270129P00385000 (~30d tenor): volume 1,949 vs open interest 399 -- new positioning, not just today's expiring weekly noise.",
+      "value": 1949,
       "ctx": {
-        "spike_expiration": 1798675200
+        "strike": 385.0,
+        "expiration": 1801180800
       }
     }
   ],
   "subscribed_findings": [
+    {
+      "key": "BMNR.pc_ratio_deviation",
+      "ticker": "BMNR",
+      "category": "options",
+      "severity": "info",
+      "title": "BMNR: put/call ratio deviating from its own baseline",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "value": 0.13396127681841968,
+      "ctx": {}
+    },
     {
       "key": "BMNR.iv_rank_high",
       "ticker": "BMNR",
       "category": "options",
       "severity": "info",
       "title": "BMNR: IV rank extreme (high)",
-      "detail": "IV rank is 81 (47 days of history) -- premium is rich relative to its own recent range.",
-      "value": 81.10492914845568,
+      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.38031242568823,
       "ctx": {}
     },
     {
@@ -154,17 +142,16 @@
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.33.",
-      "value": 0.27235023041474654,
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "value": 0.271076276046645,
       "ctx": {}
     }
   ],
   "posted": [
-    "NOW.unusual_activity.NOW270129P00069000",
-    "BMNR.iv_rank_high",
-    "GLD.pc_ratio_deviation",
-    "GOOGL.insider_cluster.53",
-    "JPM.pc_ratio_deviation"
+    "TSLA.unusual_activity.TSLA270129P00385000",
+    "AAPL.iv_rank_high",
+    "BMNR.pc_ratio_deviation",
+    "MSFT.pc_ratio_deviation"
   ],
   "scan_errors": [],
   "tickers_scanned": [
