@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "findings": [
     {
       "key": "AAPL.iv_rank_high",
@@ -7,8 +7,8 @@
       "category": "options",
       "severity": "info",
       "title": "AAPL: IV rank extreme (high)",
-      "detail": "IV rank is 82 (109 days of history) -- premium is rich relative to its own recent range.",
-      "value": 81.80797030670053,
+      "detail": "IV rank is 85 (110 days of history) -- premium is rich relative to its own recent range.",
+      "value": 85.49033014260597,
       "ctx": {}
     },
     {
@@ -17,7 +17,7 @@
       "category": "options",
       "severity": "info",
       "title": "BMNR: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.29.",
       "value": 0.13396127681841968,
       "ctx": {}
     },
@@ -27,8 +27,8 @@
       "category": "options",
       "severity": "info",
       "title": "BMNR: IV rank extreme (high)",
-      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
-      "value": 82.38031242568823,
+      "detail": "IV rank is 85 (49 days of history) -- premium is rich relative to its own recent range.",
+      "value": 84.6004240564264,
       "ctx": {}
     },
     {
@@ -37,8 +37,18 @@
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 0.77.",
       "value": 0.271076276046645,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_high",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (high)",
+      "detail": "IV rank is 80 (49 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.05292453691031,
       "ctx": {}
     },
     {
@@ -57,8 +67,8 @@
       "category": "options",
       "severity": "info",
       "title": "JPM: IV rank extreme (high)",
-      "detail": "IV rank is 86 (109 days of history) -- premium is rich relative to its own recent range.",
-      "value": 85.76531523486337,
+      "detail": "IV rank is 90 (110 days of history) -- premium is rich relative to its own recent range.",
+      "value": 89.64100732273621,
       "ctx": {}
     },
     {
@@ -67,7 +77,7 @@
       "category": "options",
       "severity": "info",
       "title": "MSFT: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.27 vs its own 10-day average of 0.68.",
+      "detail": "Put/call volume ratio is 1.27 vs its own 10-day average of 0.79.",
       "value": 1.2660098522167487,
       "ctx": {}
     },
@@ -77,8 +87,8 @@
       "category": "options",
       "severity": "info",
       "title": "MSFT: IV rank extreme (high)",
-      "detail": "IV rank is 87 (110 days of history) -- premium is rich relative to its own recent range.",
-      "value": 87.15884102962102,
+      "detail": "IV rank is 93 (111 days of history) -- premium is rich relative to its own recent range.",
+      "value": 93.11861337472513,
       "ctx": {}
     },
     {
@@ -87,7 +97,7 @@
       "category": "options",
       "severity": "info",
       "title": "NUGT: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 1.54 vs its own 10-day average of 0.85.",
+      "detail": "Put/call volume ratio is 1.54 vs its own 10-day average of 0.95.",
       "value": 1.5416666666666667,
       "ctx": {}
     },
@@ -113,6 +123,16 @@
         "strike": 385.0,
         "expiration": 1801180800
       }
+    },
+    {
+      "key": "TSLA.iv_rank_high",
+      "ticker": "TSLA",
+      "category": "options",
+      "severity": "info",
+      "title": "TSLA: IV rank extreme (high)",
+      "detail": "IV rank is 82 (111 days of history) -- premium is rich relative to its own recent range.",
+      "value": 82.36585426696934,
+      "ctx": {}
     }
   ],
   "subscribed_findings": [
@@ -122,7 +142,7 @@
       "category": "options",
       "severity": "info",
       "title": "BMNR: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.34.",
+      "detail": "Put/call volume ratio is 0.13 vs its own 10-day average of 0.29.",
       "value": 0.13396127681841968,
       "ctx": {}
     },
@@ -132,8 +152,8 @@
       "category": "options",
       "severity": "info",
       "title": "BMNR: IV rank extreme (high)",
-      "detail": "IV rank is 82 (48 days of history) -- premium is rich relative to its own recent range.",
-      "value": 82.38031242568823,
+      "detail": "IV rank is 85 (49 days of history) -- premium is rich relative to its own recent range.",
+      "value": 84.6004240564264,
       "ctx": {}
     },
     {
@@ -142,16 +162,24 @@
       "category": "options",
       "severity": "info",
       "title": "GLD: put/call ratio deviating from its own baseline",
-      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 1.25.",
+      "detail": "Put/call volume ratio is 0.27 vs its own 10-day average of 0.77.",
       "value": 0.271076276046645,
+      "ctx": {}
+    },
+    {
+      "key": "GLD.iv_rank_high",
+      "ticker": "GLD",
+      "category": "options",
+      "severity": "info",
+      "title": "GLD: IV rank extreme (high)",
+      "detail": "IV rank is 80 (49 days of history) -- premium is rich relative to its own recent range.",
+      "value": 80.05292453691031,
       "ctx": {}
     }
   ],
   "posted": [
-    "TSLA.unusual_activity.TSLA270129P00385000",
-    "AAPL.iv_rank_high",
-    "BMNR.pc_ratio_deviation",
-    "MSFT.pc_ratio_deviation"
+    "GLD.iv_rank_high",
+    "TSLA.iv_rank_high"
   ],
   "scan_errors": [],
   "tickers_scanned": [
